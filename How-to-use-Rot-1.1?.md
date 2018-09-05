@@ -5,7 +5,9 @@ When you use “rotX” command you have to type “Rot.rotX()”. Then you must
 Simply the rotX-command translate the second arguments in rot-language that you give in first argument.
 
 EXAMPLE:
-![](https://myhtmlstorage.files.wordpress.com/2018/09/screen-shot-2018-09-05-at-19-02-31.png)
+
+-![](https://myhtmlstorage.files.wordpress.com/2018/09/screen-shot-2018-09-05-at-19-02-31.png)
+
 The output of this code will be "Uryyb jbeyq!".
-![](https://myhtmlstorage.files.wordpress.com/2018/09/screen-shot-2018-09-05-at-19-02-45.png)
+-![](https://myhtmlstorage.files.wordpress.com/2018/09/screen-shot-2018-09-05-at-19-02-45.png)
  So that code will translate the "Hello world!" to rot-13.
