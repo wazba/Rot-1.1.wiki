@@ -6,5 +6,5 @@ Simply the rotX-command translate the second arguments in rot-language that you 
 
 EXAMPLE:
 `import Rot;`
-`print(Rot.rotX(13, Hello world!));`
+`print(Rot.rotX(13, "Hello world!"));`
 The output of this code will be "Uryyb jbeyq!". So that code will translate the "Hello world!" to rot-13.
